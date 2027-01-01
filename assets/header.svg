@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Amyn Othmen — Developer building AI utility tools, WebAR experiences, and web apps">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="88%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base rounded card -->
+  <rect x="0" y="0" width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect x="0" y="0" width="1200" height="300" rx="18" fill="url(#glowLeft)"/>
+  <rect x="0" y="0" width="1200" height="300" rx="18" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="298.5" rx="17.25" fill="none" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Subtle decorative geometry on right -->
+  <g transform="translate(970, 150)" fill="none" stroke-opacity="0.35">
+    <circle r="105" stroke="#38bdf8" stroke-width="1"/>
+    <circle r="76" stroke="#818cf8" stroke-width="1" stroke-dasharray="6 6"/>
+    <circle r="48" stroke="#f59e0b" stroke-width="1.2"/>
+    <polygon points="0,-32 28,16 -28,16" stroke="#fbbf24" stroke-width="1.2" fill="#f59e0b" fill-opacity="0.06"/>
+    <circle cx="0" cy="-105" r="4" fill="#38bdf8" stroke="none"/>
+    <circle cx="76" cy="0" r="3.5" fill="#818cf8" stroke="none"/>
+    <circle cx="-34" cy="34" r="3.5" fill="#f59e0b" stroke="none"/>
+  </g>
+
+  <!-- Left content -->
+  <g transform="translate(68, 74)">
+    <!-- Status pill -->
+    <rect x="0" y="0" width="244" height="30" rx="15" fill="#0f172a" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+    <circle cx="18" cy="15" r="5" fill="#22c55e"/>
+    <text x="33" y="19.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#cbd5e1" letter-spacing="0.6">OPEN TO COLLABORATION</text>
+
+    <!-- Name -->
+    <text x="0" y="92" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="-0.8">Amyn Othmen</text>
+
+    <!-- Gradient accent bar -->
+    <rect x="0" y="110" width="110" height="4" rx="2" fill="url(#accent)"/>
+
+    <!-- Subtitle -->
+    <text x="0" y="146" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" fill="#cbd5e1">Building AI Utility Tools, WebAR Experiences &amp; Interactive Web Apps</text>
+
+    <!-- Metadata line -->
+    <text x="0" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#94a3b8" letter-spacing="0.2">@amyn-ai  &#8226;  Germany  &#8226;  Python  &#8226;  Prompt Engineering  &#8226;  WebAR</text>
+  </g>
+</svg>
