@@ -26,7 +26,7 @@ Hi, I'm **Amyn Othmen** (`@amyn-ai`), a developer based in **Germany** with **Tu
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| [**Tunisia-AR-Heritage-MVP**](https://github.com/amyn-ai/Tunisia-AR-Heritage-MVP) | Multilingual (`EN` / `FR` / `AR` with RTL support) WebAR cultural heritage prototype showcasing ancient Tunisian monuments, paired with an interactive spiral data visualization dashboard. | `HTML` · `CSS` · `JavaScript` · `A-Frame` · `AR.js` · `Python` · `Streamlit` · `Altair` | [Repository](https://github.com/amyn-ai/Tunisia-AR-Heritage-MVP) |
+| [**Tunisia-AR-Heritage-MVP**](https://github.com/amyn-ai/Tunisia-AR-Heritage-MVP) | Multilingual (`EN` / `FR` / `AR` with RTL support) WebAR cultural heritage prototype showcasing ancient Tunisian monuments, paired with an interactive spiral data visualization dashboard. | `HTML` · `CSS` · `JavaScript` · `A-Frame` · `AR.js` · `Python` · `Streamlit` · `Altair` | [Live Demo](https://amyn-ai.github.io/Tunisia-AR-Heritage-MVP/) · [Repository](https://github.com/amyn-ai/Tunisia-AR-Heritage-MVP) |
 | [**THEAI**](https://github.com/amyn-ai/THEAI) | Dark-themed **AI Prompt Builder** web app that structures user topics into detailed, execution-ready prompts for modern LLMs such as Gemini and ChatGPT. | `HTML` · `CSS` · `JavaScript` · `GitHub Pages` | [Live Demo](https://amyn-ai.github.io/THEAI/) · [Repository](https://github.com/amyn-ai/THEAI) |
 
 ---
